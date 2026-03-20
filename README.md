@@ -1,3 +1,3 @@
-👀 I’m interested in Computer Science, Data Science, Machine Learning and IT Security
-🌱 I’m currently completing a Masters in Computer Science at the University of Bonn
-💞️ I’m looking forward to utilising my CompSci & Data Analytical skills with a reputable company
+👀 I’m currently looking for full time positions in Data Analytics, Data Engineering and Data Science related jobs
+🌱 I’m currently completing  Masters in Computer Science at the University of Bonn.Expected to finish masters by April 2026.
+
